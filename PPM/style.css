@@ -1,0 +1,345 @@
+/* Estilos básicos do website da campanha Tema 10 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #080b0a;
+    color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+.topo {
+    min-height: 75px;
+    padding: 18px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    border-bottom: 1px solid #242b25;
+    background-color: #080b0a;
+}
+
+.marcas {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.marcas img {
+    display: block;
+    width: auto;
+    height: 42px;
+    max-width: 145px;
+    object-fit: contain;
+}
+
+.logo-texto {
+    color: white;
+    text-decoration: none;
+    font-size: 22px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo-texto span,
+.hero h1 span {
+    color: #a6ff00;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+}
+
+nav a {
+    color: #ddd;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a6ff00;
+}
+
+/* Apresentação */
+.hero {
+    min-height: 520px;
+    padding: 90px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: radial-gradient(circle at 80% 45%, #1b3420 0, #101711 25%, #080b0a 65%);
+}
+
+.hero-conteudo {
+    max-width: 650px;
+}
+
+.etiqueta {
+    color: #a6ff00;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: clamp(42px, 7vw, 76px);
+    line-height: 1.05;
+    margin-bottom: 22px;
+    text-transform: uppercase;
+}
+
+.intro {
+    color: #c9c9c9;
+    font-size: 18px;
+    max-width: 480px;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    padding: 12px 22px;
+    background-color: #a6ff00;
+    color: #080b0a;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+}
+
+.botao span {
+    margin-left: 12px;
+    font-size: 20px;
+}
+
+.hero-destaque {
+    text-align: center;
+    color: #a6ff00;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.circulo {
+    width: 210px;
+    height: 210px;
+    margin: 0 auto 18px;
+    border: 2px solid #a6ff00;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #a6ff00;
+    font-size: 110px;
+    font-weight: bold;
+    box-shadow: 0 0 35px #a6ff0030;
+}
+
+/* Secções gerais */
+.secao {
+    padding: 85px 8%;
+}
+
+.secao h2 {
+    max-width: 750px;
+    font-size: clamp(30px, 4vw, 46px);
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
+
+.texto-largo {
+    max-width: 800px;
+    color: #c9c9c9;
+    font-size: 18px;
+}
+
+.grelha {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+    margin-top: 35px;
+}
+
+.cartao {
+    position: relative;
+    min-height: 250px;
+    padding: 25px;
+    background-color: #111713;
+    border: 1px solid #293329;
+    border-radius: 8px;
+}
+
+.cartao:hover {
+    border-color: #a6ff00;
+    transform: translateY(-4px);
+    transition: 0.2s;
+}
+
+.numero {
+    color: #a6ff00;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.icone {
+    font-size: 30px;
+    margin: 20px 0 10px;
+}
+
+.cartao h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.cartao p,
+.futuro p,
+.redes > p:not(.etiqueta):not(.nota) {
+    color: #bdbdbd;
+    font-size: 15px;
+}
+
+/* Futuro */
+.futuro {
+    background-color: #111713;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.lista {
+    list-style: none;
+}
+
+.lista li {
+    padding: 13px 0;
+    border-bottom: 1px solid #354034;
+    font-size: 17px;
+}
+
+.lista li::before {
+    content: "✓";
+    color: #a6ff00;
+    font-weight: bold;
+    margin-right: 12px;
+}
+
+/* Redes sociais */
+.redes {
+    text-align: center;
+}
+
+.redes h2 {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.redes-botoes {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 30px;
+}
+
+.redes-botoes a {
+    color: #a6ff00;
+    border: 1px solid #a6ff00;
+    padding: 11px 22px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.redes-botoes a:hover {
+    color: #080b0a;
+    background-color: #a6ff00;
+}
+
+.nota {
+    color: #858585;
+    font-size: 12px;
+    margin-top: 20px;
+}
+
+footer {
+    padding: 25px 8%;
+    text-align: center;
+    border-top: 1px solid #242b25;
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.marcas-rodape {
+    justify-content: center;
+    margin-bottom: 18px;
+}
+
+.marcas-rodape img {
+    height: 38px;
+    max-width: 130px;
+}
+
+/* Ajustes para telemóveis */
+@media (max-width: 850px) {
+    .topo {
+        flex-direction: column;
+    }
+
+    .marcas img {
+        height: 36px;
+        max-width: 125px;
+    }
+
+    .hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-top: 65px;
+    }
+
+    .hero-destaque {
+        align-self: center;
+    }
+
+    .grelha {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .futuro {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .grelha {
+        grid-template-columns: 1fr;
+    }
+
+    .secao {
+        padding: 60px 7%;
+    }
+
+    .circulo {
+        width: 160px;
+        height: 160px;
+        font-size: 80px;
+    }
+}
